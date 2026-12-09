@@ -1,0 +1,56 @@
+{
+  "limiar": 0.2,
+  "precisao": 0.9322916666666666,
+  "recall": 0.36069651741293535,
+  "total_det_bruto": 443.27272727272725,
+  "estimativa": 1145.726253918495,
+  "ic95": [
+    800.0105087412019,
+    1645.231795665306
+  ],
+  "por_estrato": {
+    "0 OSM": {
+      "N": 1041,
+      "n": 66,
+      "media_det": 0.13636363636363635
+    },
+    "1-2 OSM": {
+      "N": 109,
+      "n": 66,
+      "media_det": 0.6818181818181818
+    },
+    "3+ OSM": {
+      "N": 66,
+      "n": 66,
+      "media_det": 3.4393939393939394
+    }
+  },
+  "razao_osm": 795.7618133099976,
+  "osm_total_celulas": 653,
+  "captura_recaptura_amostra": {
+    "n_osm": 596,
+    "n_det": 281,
+    "n_ambos": 203
+  },
+  "lincoln_petersen_total": 903.9064039408867,
+  "precisao_wilson95": [
+    0.8689918917654831,
+    0.9707355104619193
+  ],
+  "recall_wilson95": [
+    0.29669087731339805,
+    0.42858600434373184
+  ],
+  "amostragem_bruta": {
+    "total_bruto": 443.27272727272725,
+    "ic95": [
+      330.469696969697,
+      594.4352272727267
+    ],
+    "meia_largura_relativa": 0.2977461888159687,
+    "n_para_margem_15pct": 781
+  },
+  "osm_total_descobertas": 653,
+  "n_celulas_grade": 1216,
+  "n_celulas_amostra": 198
+}

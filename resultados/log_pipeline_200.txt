@@ -1,0 +1,91 @@
+1216 células no município; por estrato:
+estrato
+0    1041
+1     109
+2      66
+Name: count, dtype: int64
+células:   0%|          | 0/198 [00:00<?, ?it/s]células:   1%|          | 1/198 [00:43<2:24:15, 43.94s/it]células:   1%|1         | 2/198 [00:51<1:12:45, 22.27s/it]células:   2%|1         | 3/198 [00:59<51:29, 15.85s/it]  células:   2%|2         | 4/198 [01:07<41:26, 12.82s/it]células:   3%|2         | 5/198 [01:19<40:30, 12.60s/it]células:   3%|3         | 6/198 [01:32<40:57, 12.80s/it]células:   4%|3         | 7/198 [01:41<35:59, 11.30s/it]células:   4%|4         | 8/198 [01:48<32:04, 10.13s/it]células:   5%|4         | 9/198 [02:02<35:16, 11.20s/it]células:   5%|5         | 10/198 [02:12<34:26, 10.99s/it]células:   6%|5         | 11/198 [02:19<30:40,  9.84s/it]células:   6%|6         | 12/198 [02:27<28:33,  9.21s/it]células:   7%|6         | 13/198 [02:37<28:38,  9.29s/it]células:   7%|7         | 14/198 [02:47<29:48,  9.72s/it]células:   8%|7         | 15/198 [02:57<29:38,  9.72s/it]células:   8%|8         | 16/198 [03:06<28:38,  9.44s/it]células:   9%|8         | 17/198 [03:15<28:17,  9.38s/it]células:   9%|9         | 18/198 [03:22<25:45,  8.58s/it]células:  10%|9         | 19/198 [03:30<24:53,  8.34s/it]células:  10%|#         | 20/198 [03:38<24:50,  8.38s/it]células:  11%|#         | 21/198 [03:49<27:05,  9.18s/it]células:  11%|#1        | 22/198 [03:59<27:11,  9.27s/it]células:  12%|#1        | 23/198 [04:10<29:04,  9.97s/it]células:  12%|#2        | 24/198 [04:19<27:34,  9.51s/it]células:  13%|#2        | 25/198 [04:28<27:13,  9.44s/it]células:  13%|#3        | 26/198 [04:38<27:15,  9.51s/it]células:  14%|#3        | 27/198 [04:47<26:35,  9.33s/it]células:  14%|#4        | 28/198 [04:55<25:25,  8.97s/it]células:  15%|#4        | 29/198 [05:06<27:05,  9.62s/it]células:  15%|#5        | 30/198 [05:18<28:54, 10.33s/it]células:  16%|#5        | 31/198 [05:28<28:21, 10.19s/it]células:  16%|#6        | 32/198 [05:36<26:42,  9.65s/it]células:  17%|#6        | 33/198 [05:44<24:54,  9.06s/it]células:  17%|#7        | 34/198 [05:52<23:47,  8.70s/it]células:  18%|#7        | 35/198 [06:01<24:35,  9.05s/it]células:  18%|#8        | 36/198 [06:12<25:29,  9.44s/it]células:  19%|#8        | 37/198 [06:24<27:45, 10.35s/it]células:  19%|#9        | 38/198 [06:33<26:23,  9.90s/it]células:  20%|#9        | 39/198 [06:42<25:05,  9.47s/it]células:  20%|##        | 40/198 [06:50<23:57,  9.10s/it]células:  21%|##        | 41/198 [06:58<22:41,  8.67s/it]células:  21%|##1       | 42/198 [07:07<23:26,  9.02s/it]células:  22%|##1       | 43/198 [07:17<23:24,  9.06s/it]células:  22%|##2       | 44/198 [07:32<27:53, 10.87s/it]células:  23%|##2       | 45/198 [07:43<28:11, 11.06s/it]células:  23%|##3       | 46/198 [07:57<29:54, 11.81s/it]células:  24%|##4       | 48/198 [08:09<22:54,  9.17s/it]células:  25%|##4       | 49/198 [08:18<22:34,  9.09s/it]células:  25%|##5       | 50/198 [08:28<23:11,  9.40s/it]células:  26%|##5       | 51/198 [08:40<24:44, 10.10s/it]células:  26%|##6       | 52/198 [08:53<26:48, 11.02s/it]células:  27%|##6       | 53/198 [09:02<25:06, 10.39s/it]células:  27%|##7       | 54/198 [09:11<23:57,  9.98s/it]células:  28%|##7       | 55/198 [09:25<26:21, 11.06s/it]células:  28%|##8       | 56/198 [09:33<24:15, 10.25s/it]células:  29%|##8       | 57/198 [09:45<25:10, 10.71s/it]células:  29%|##9       | 58/198 [09:56<25:10, 10.79s/it]células:  30%|##9       | 59/198 [10:06<24:39, 10.64s/it]células:  30%|###       | 60/198 [10:15<22:54,  9.96s/it]células:  31%|###       | 61/198 [10:23<21:57,  9.62s/it]células:  31%|###1      | 62/198 [10:32<20:49,  9.19s/it]células:  32%|###1      | 63/198 [10:41<20:35,  9.16s/it]células:  32%|###2      | 64/198 [10:53<22:39, 10.15s/it]células:  33%|###2      | 65/198 [11:02<21:43,  9.80s/it]células:  33%|###3      | 66/198 [11:13<22:05, 10.04s/it]células:  34%|###3      | 67/198 [11:22<21:14,  9.73s/it]células:  34%|###4      | 68/198 [11:31<20:47,  9.60s/it]células:  35%|###5      | 70/198 [11:41<16:04,  7.53s/it]células:  36%|###5      | 71/198 [11:51<17:05,  8.07s/it]células:  36%|###6      | 72/198 [12:00<17:19,  8.25s/it]células:  37%|###6      | 73/198 [12:08<17:20,  8.33s/it]células:  37%|###7      | 74/198 [12:17<17:27,  8.45s/it]células:  38%|###8      | 76/198 [12:25<13:06,  6.45s/it]células:  39%|###8      | 77/198 [12:34<14:04,  6.98s/it]células:  40%|###9      | 79/198 [12:41<11:19,  5.71s/it]células:  40%|####      | 80/198 [12:50<12:23,  6.30s/it]células:  41%|####      | 81/198 [12:59<13:32,  6.95s/it]células:  41%|####1     | 82/198 [13:07<14:26,  7.47s/it]células:  42%|####1     | 83/198 [13:15<14:20,  7.48s/it]células:  42%|####2     | 84/198 [13:24<14:56,  7.87s/it]células:  43%|####2     | 85/198 [13:32<15:04,  8.00s/it]células:  43%|####3     | 86/198 [13:40<14:47,  7.93s/it]células:  44%|####4     | 88/198 [13:48<11:17,  6.16s/it]células:  45%|####4     | 89/198 [13:58<12:45,  7.02s/it]células:  45%|####5     | 90/198 [14:07<13:51,  7.70s/it]células:  46%|####5     | 91/198 [14:14<13:24,  7.52s/it]células:  46%|####6     | 92/198 [14:22<13:15,  7.51s/it]células:  47%|####6     | 93/198 [14:31<13:51,  7.92s/it]células:  47%|####7     | 94/198 [14:39<13:40,  7.89s/it]células:  49%|####8     | 97/198 [14:48<08:58,  5.34s/it]células:  49%|####9     | 98/198 [14:57<10:10,  6.10s/it]células:  50%|#####     | 99/198 [15:06<11:11,  6.78s/it]células:  51%|#####     | 100/198 [15:15<11:55,  7.30s/it]células:  51%|#####1    | 101/198 [15:24<12:21,  7.64s/it]células:  52%|#####1    | 102/198 [15:32<12:25,  7.76s/it]células:  52%|#####2    | 103/198 [15:41<12:39,  8.00s/it]células:  54%|#####3    | 106/198 [15:48<07:39,  5.00s/it]células:  54%|#####4    | 107/198 [15:57<08:39,  5.71s/it]células:  55%|#####4    | 108/198 [16:06<09:42,  6.47s/it]células:  55%|#####5    | 109/198 [16:15<10:38,  7.17s/it]células:  56%|#####5    | 110/198 [16:23<10:49,  7.38s/it]células:  56%|#####6    | 111/198 [16:32<11:21,  7.83s/it]células:  57%|#####6    | 112/198 [16:42<11:55,  8.32s/it]células:  58%|#####7    | 114/198 [16:51<09:21,  6.68s/it]células:  58%|#####8    | 115/198 [17:00<10:13,  7.39s/it]células:  59%|#####8    | 116/198 [17:09<10:34,  7.74s/it]células:  59%|#####9    | 117/198 [17:19<11:20,  8.41s/it]células:  60%|#####9    | 118/198 [17:28<11:11,  8.40s/it]células:  61%|######    | 120/198 [17:36<08:23,  6.46s/it]células:  61%|######1   | 121/198 [17:44<08:53,  6.93s/it]células:  62%|######2   | 123/198 [17:53<07:16,  5.82s/it]células:  63%|######2   | 124/198 [18:01<07:52,  6.38s/it]células:  63%|######3   | 125/198 [18:10<08:33,  7.04s/it]células:  64%|######4   | 127/198 [18:20<07:25,  6.27s/it]células:  64%|######4   | 127/198 [18:24<10:17,  8.69s/it]
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\ebeloni\Downloads\quadras-tenis-sp\src\pipeline.py", line 50, in <module>
+    main()
+  File "C:\Users\ebeloni\Downloads\quadras-tenis-sp\src\pipeline.py", line 36, in main
+    dets = validacao.detectar_celulas(amostra)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ebeloni\Downloads\quadras-tenis-sp\src\validacao.py", line 39, in detectar_celulas
+    for d in detectar(img, r.cx * LADO_TILES, r.cy * LADO_TILES):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ebeloni\Downloads\quadras-tenis-sp\src\detector.py", line 41, in detectar
+    res = modelo().predict(crops, imgsz=JANELA, conf=CONF_MIN, verbose=False, batch=4)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ebeloni\Downloads\quadras-tenis-sp\.venv\Lib\site-packages\ultralytics\engine\model.py", line 536, in predict
+    return self.predictor.predict_cli(source=source) if is_cli else self.predictor(source=source, stream=stream)
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ebeloni\Downloads\quadras-tenis-sp\.venv\Lib\site-packages\ultralytics\engine\predictor.py", line 225, in __call__
+    return list(self.stream_inference(source, model, *args, **kwargs))  # merge list of Results into one
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ebeloni\Downloads\quadras-tenis-sp\.venv\Lib\site-packages\torch\utils\_contextlib.py", line 71, in inference_mode
+    response = gen.send(None)
+               ^^^^^^^^^^^^^^
+  File "C:\Users\ebeloni\Downloads\quadras-tenis-sp\.venv\Lib\site-packages\ultralytics\engine\predictor.py", line 330, in stream_inference
+    preds = self.inference(im, *args, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ebeloni\Downloads\quadras-tenis-sp\.venv\Lib\site-packages\ultralytics\engine\predictor.py", line 182, in inference
+    return self.model(im, augment=self.args.augment, visualize=visualize, embed=self.args.embed, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ebeloni\Downloads\quadras-tenis-sp\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ebeloni\Downloads\quadras-tenis-sp\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ebeloni\Downloads\quadras-tenis-sp\.venv\Lib\site-packages\ultralytics\nn\autobackend.py", line 701, in forward
+    y = self.model(im, augment=augment, visualize=visualize, embed=embed, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ebeloni\Downloads\quadras-tenis-sp\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ebeloni\Downloads\quadras-tenis-sp\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ebeloni\Downloads\quadras-tenis-sp\.venv\Lib\site-packages\ultralytics\nn\tasks.py", line 137, in forward
+    return self.predict(x, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ebeloni\Downloads\quadras-tenis-sp\.venv\Lib\site-packages\ultralytics\nn\tasks.py", line 154, in predict
+    return self._predict_once(x, profile, visualize, embed)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ebeloni\Downloads\quadras-tenis-sp\.venv\Lib\site-packages\ultralytics\nn\tasks.py", line 176, in _predict_once
+    x = m(x)  # run
+        ^^^^
+  File "C:\Users\ebeloni\Downloads\quadras-tenis-sp\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ebeloni\Downloads\quadras-tenis-sp\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ebeloni\Downloads\quadras-tenis-sp\.venv\Lib\site-packages\ultralytics\nn\modules\block.py", line 307, in forward
+    return self.cv2(torch.cat(y, 1))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ebeloni\Downloads\quadras-tenis-sp\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ebeloni\Downloads\quadras-tenis-sp\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ebeloni\Downloads\quadras-tenis-sp\.venv\Lib\site-packages\ultralytics\nn\modules\conv.py", line 89, in forward_fuse
+    return self.act(self.conv(x))
+                    ^^^^^^^^^^^^
+  File "C:\Users\ebeloni\Downloads\quadras-tenis-sp\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ebeloni\Downloads\quadras-tenis-sp\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ebeloni\Downloads\quadras-tenis-sp\.venv\Lib\site-packages\torch\nn\modules\conv.py", line 565, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ebeloni\Downloads\quadras-tenis-sp\.venv\Lib\site-packages\torch\nn\modules\conv.py", line 560, in _conv_forward
+    return F.conv2d(
+           ^^^^^^^^^
+RuntimeError: [enforce fail at alloc_cpu.cpp:117] data. DefaultCPUAllocator: not enough memory: you tried to allocate 150994944 bytes.
